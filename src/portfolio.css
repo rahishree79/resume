@@ -1,0 +1,183 @@
+body {
+  margin: 0;
+  padding: 0;
+
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #141e30,
+    #243b55
+  );
+
+  color: white;
+}
+
+/* MAIN */
+
+.main {
+  max-width: 850px;
+
+  margin: auto;
+
+  padding: 20px;
+}
+
+/* HERO */
+
+.hero {
+  text-align: center;
+
+  padding: 40px 20px;
+
+  width: fit-content;
+
+  margin: auto;
+}
+
+/* IMAGE */
+
+.img {
+  width: 160px;
+
+  height: 160px;
+
+  border-radius: 50%;
+
+  border: 4px solid white;
+
+  object-fit: cover;
+
+  object-position: top;
+
+  margin-bottom: 20px;
+
+  transition: 0.3s ease;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.img:hover {
+  transform: scale(1.05);
+}
+
+/* NAME */
+
+.name {
+  font-size: 32px;
+
+  font-weight: bold;
+
+  color: #ffb6c1;
+
+  display: inline-block;
+
+  padding-bottom: 8px;
+
+  line-height: 1.3;
+
+  overflow: hidden;
+
+  white-space: nowrap;
+
+  border-right: 3px solid white;
+
+  letter-spacing: 2px;
+
+  animation:
+    typing 4s steps(30, end) forwards,
+    blink 0.8s infinite;
+
+  text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/* TAGLINE */
+
+.tagline {
+  color: #c99de4;
+
+  margin-top: 10px;
+}
+
+/* CARD */
+
+.card {
+  background: rgba(255,255,255,0.1);
+
+  backdrop-filter: blur(10px);
+
+  padding: 25px;
+
+  margin-top: 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* FORM */
+
+.form {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.form input,
+.form textarea {
+  margin-top: 12px;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  font-size: 16px;
+}
+
+/* BUTTON */
+
+.form button {
+  margin-top: 15px;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #5e0267;
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #ff5277;
+}
+
+/* TYPING EFFECT */
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
